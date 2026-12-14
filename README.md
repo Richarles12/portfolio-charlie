@@ -23,7 +23,7 @@ Buscando oportunidade como Red Teamer / Pentester (CLT ou freelancer).
 ## 📄 Relatórios
 - [Kruidvat — XSS](relatorios/kruidvat-xss.pdf)
 - [Bentley — Swagger](relatorios/bentley-swagger.pdf)
-- [Active Directory — Laboratório](relatorios/active-directory-lab.pdf)
+- [CodinGame — Information Disclosure](relatorios/codingame-info-disclosure.pdf)
 
 ## 🎓 Certificações
 - Cisco Networking Academy — Ethical Hacker (Ago/2026) — *certificado em correção de nome, publicação pendente*
