@@ -24,6 +24,12 @@ Buscando oportunidade como Red Teamer / Pentester (CLT ou freelancer).
 - [Kruidvat — XSS](relatorios/kruidvat-xss.pdf)
 - [Bentley — Swagger](relatorios/bentley-swagger.pdf)
 - [CodinGame — Information Disclosure](relatorios/codingame-info-disclosure.pdf)
+  
+## 🚀 Projetos
+- **Conversor Neural** — PWA de acessibilidade que converte texto em áudio com síntese de voz, tradução integrada, anotações e avaliação. Desenvolvido durante os estudos em cibersegurança para facilitar a leitura de conteúdo.
+  - Stack: HTML/CSS/JS puro, Web Speech API, MediaRecorder, PWA (manifest inline), Google Translate endpoint.
+  - Demo: [comfy-duckanoo-d0b9ba.netlify.app](https://comfy-duckanoo-d0b9ba.netlify.app/)
+  - Repositório: [conversor-neural](https://github.com/Richarles12/conversor-neural)
 
 ## 🎓 Certificações
 - Cisco Networking Academy — Ethical Hacker (Ago/2026) — *certificado em correção de nome, publicação pendente*
